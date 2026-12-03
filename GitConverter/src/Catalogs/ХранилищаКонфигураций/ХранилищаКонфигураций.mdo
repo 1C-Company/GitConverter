@@ -12,7 +12,6 @@
     <key>ru</key>
     <value>Хранилища конфигураций</value>
   </synonym>
-  <comment></comment>
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Catalog.ХранилищаКонфигураций.StandardAttribute.Description</inputByString>
   <searchStringModeOnInputByString>AnyPart</searchStringModeOnInputByString>
@@ -20,93 +19,75 @@
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>PredefinedDataName</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Predefined</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Ref</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>DeletionMark</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>IsFolder</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Owner</name>
-    <comment></comment>
     <fillFromFillingValue>true</fillFromFillingValue>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Parent</name>
-    <comment></comment>
     <fillFromFillingValue>true</fillFromFillingValue>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Description</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Code</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
@@ -137,7 +118,6 @@
       <key>ru</key>
       <value>Адрес</value>
     </synonym>
-    <comment></comment>
     <type>
       <types>String</types>
       <stringQualifiers/>
@@ -146,10 +126,117 @@
       <key>ru</key>
       <value>Каталог хранилища или строка адреса соединения с хранилищем.</value>
     </toolTip>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e17f8980-c056-4a8f-b628-11c972d6459f">
+    <name>АдресРепозиторияGit</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес репозитория git</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Адрес репозитория Git на сервере. Возможно указание http, https или ssh адреса.  Для варианта SSH авторизации необходимо настроить авторизацию на Git-сервер для пользователя ОС от имени которого запущен сервер 1С.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="53717675-a1d7-499f-91bd-89e9d50bf407">
+    <name>БазовыйПроект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Базовый проект</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ХранилищаКонфигураций</types>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <choiceParameters>
+      <name>Отбор.ТипХранилища</name>
+      <value xsi:type="core:ReferenceValue">
+        <value>Enum.ТипыХранилищаКонфигураций.EnumValue.Конфигурация</value>
+      </value>
+    </choiceParameters>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cd5d26c1-db61-44fa-b213-bf32fc489f2b">
+    <name>ВерсияEDTCLI</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия EDTCLI</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВерсииEDT</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b5bdec19-0c20-4f6f-b14b-f6a8f21755aa">
+    <name>ВерсияВGit</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия в Git</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВерсииХранилища</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Версия помещенная в репозиторий Git.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.Владелец</name>
+      <field>Catalog.ХранилищаКонфигураций.StandardAttribute.Ref</field>
+    </choiceParameterLinks>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cc42b1ad-4215-4286-9f90-ed31171b7d43">
+    <name>ВерсияПлатформы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия платформы</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>25</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Версия платформы для выгрузки xml. Если не заполнена, то используется версия платформы хранилища. Если и она не заполнена - то глобальная версия платформы &quot;по умолчанию&quot; (см. в панели настроек).</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
@@ -168,298 +255,28 @@
     </type>
     <toolTip>
       <key>ru</key>
-      <value>Позволяет указать версию платформы для подключения к Хранилищу 1С, откличную от версии выгрузки. Если не указано, то используется версия платформы, указанная в справочнике настройки конрвертации хранилища.</value>
+      <value>Версия платформы для получения CF из хранилища. Если не заполнена, то используется версия платформы выгрузки XML. Если и она не заполнена - то глобальная версия платформы &quot;по умолчанию&quot; (см. в панели настроек).</value>
     </toolTip>
-    <fillChecking>ShowError</fillChecking>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="cc42b1ad-4215-4286-9f90-ed31171b7d43">
-    <name>ВерсияПлатформыВыгрузки</name>
-    <synonym>
-      <key>ru</key>
-      <value>Версия платформы выгрузки</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>25</length>
-      </stringQualifiers>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Если не указано, то используется текущая версия платформы сервера 1С:Предприятия.</value>
-    </toolTip>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillChecking>ShowError</fillChecking>
-    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="b2b6ca28-32ca-45e8-8e5a-9974c699724c">
-    <name>РегламентноеЗадание</name>
+  <attributes uuid="f6fd915a-392f-4e7c-8add-97c25765dbd9">
+    <name>ВыгружатьИзменения</name>
     <synonym>
       <key>ru</key>
-      <value>Регламентное задание</value>
+      <value>Выгружать изменения</value>
     </synonym>
-    <comment></comment>
-    <type>
-      <types>UUID</types>
-    </type>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="2f6cc1a0-2612-47b8-8b47-9426ef0d5891">
-    <name>КаталогВыгрузкиВерсий</name>
-    <synonym>
-      <key>ru</key>
-      <value>Каталог выгрузки версий</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>String</types>
-      <stringQualifiers/>
-    </type>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillChecking>ShowError</fillChecking>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="66c00a58-0e73-4ebf-9fc6-a89a3d94ddd8">
-    <name>ИмяПользователяХранилища</name>
-    <synonym>
-      <key>ru</key>
-      <value>Имя пользователя хранилища</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>100</length>
-      </stringQualifiers>
-    </type>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillChecking>ShowError</fillChecking>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="a8780eea-09bc-48dd-9b57-96b98ce3ce90">
-    <name>ПарольПользователяХранилища</name>
-    <synonym>
-      <key>ru</key>
-      <value>Пароль пользователя хранилища</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>100</length>
-      </stringQualifiers>
-    </type>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="b5bdec19-0c20-4f6f-b14b-f6a8f21755aa">
-    <name>ВерсияВGit</name>
-    <synonym>
-      <key>ru</key>
-      <value>Версия в git</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>CatalogRef.ВерсииХранилища</types>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Версия помещенная в репозиторий Git.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <choiceParameterLinks>
-      <name>Отбор.Владелец</name>
-      <field>Catalog.ХранилищаКонфигураций.StandardAttribute.Ref</field>
-    </choiceParameterLinks>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="7acadec3-b873-4fd1-9bac-18266e1f1811">
-    <name>ЛокальныйКаталогGit</name>
-    <synonym>
-      <key>ru</key>
-      <value>Локальный каталог git</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>String</types>
-      <stringQualifiers/>
-    </type>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillChecking>ShowError</fillChecking>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="18112d06-0831-4e6f-bb1e-5e707fe198f4">
-    <name>УдалятьВременныеДанныеВерсииПослеКоммита</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалять временные данные версии после коммита</value>
-    </synonym>
-    <comment></comment>
     <type>
       <types>Boolean</types>
     </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Позволяет удалять сразу после коммита каталог временных данных, необходимых для подготовки версии конвертации.</value>
-    </toolTip>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="62f22b4c-2b94-4a77-bcca-a5b95863bde9">
-    <name>ПерваяВерсия</name>
-    <synonym>
-      <key>ru</key>
-      <value>Первая версия</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>Number</types>
-      <numberQualifiers>
-        <precision>10</precision>
-      </numberQualifiers>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Первая версия в хранилище указывается, если хранилище было сокращено и есть копия хранилища. Если не указано - не учитывается.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:NumberValue">
-      <value>0</value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="ee8c5ad9-5104-46d9-85a2-b590b26d8ed5">
-    <name>ПоследняяВерсия</name>
-    <synonym>
-      <key>ru</key>
-      <value>Последняя версия</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>Number</types>
-      <numberQualifiers>
-        <precision>10</precision>
-      </numberQualifiers>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Если указано, то новые версии запрашиваться не будут.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="e17f8980-c056-4a8f-b628-11c972d6459f">
-    <name>АдресРепозиторияGit</name>
-    <synonym>
-      <key>ru</key>
-      <value>Адрес репозитория git</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>1000</length>
-      </stringQualifiers>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Адрес репозитория Git на сервере. Возможно указание http, https или ssh адреса.  Для варианта SSH авторизации необходимо настроить авторизацию на Git-сервер для пользователя ОС от имени которого запущен сервер 1С.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue">
-      <value></value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="81e5a1a6-ed57-40f2-a6b5-4457e89ab051">
-    <name>ПользовательСервераGit</name>
-    <synonym>
-      <key>ru</key>
-      <value>Пользователь сервера git</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>100</length>
-      </stringQualifiers>
-    </type>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillChecking>ShowError</fillChecking>
-    <fillValue xsi:type="core:StringValue">
-      <value></value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="06cfe4da-d495-426e-82fe-8e2611ac68f1">
-    <name>ПарольСервераGit</name>
-    <synonym>
-      <key>ru</key>
-      <value>Пароль сервера git</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>100</length>
-      </stringQualifiers>
-    </type>
-    <passwordMode>true</passwordMode>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillChecking>ShowError</fillChecking>
-    <fillValue xsi:type="core:StringValue">
-      <value></value>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:BooleanValue">
+      <value>true</value>
     </fillValue>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
@@ -470,7 +287,6 @@
       <key>ru</key>
       <value>Выполнять коммиты</value>
     </synonym>
-    <comment></comment>
     <type>
       <types>Boolean</types>
     </type>
@@ -478,287 +294,9 @@
       <key>ru</key>
       <value>Разрешает выполнение коммитов в репозиторий git.</value>
     </toolTip>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="dfb1f66e-af47-43b8-8640-8238b76a2cc4">
-    <name>МаксимальноеКоличествоПодготавливаемыхВерсий</name>
-    <synonym>
-      <key>ru</key>
-      <value>Максимальное количество подготавливаемых версий</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>Number</types>
-      <numberQualifiers>
-        <precision>10</precision>
-        <nonNegative>true</nonNegative>
-      </numberQualifiers>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Количество версий которое может быть подготовлено заранее перед коммитом. Если не указано, то без ограничений.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:NumberValue">
-      <value>0</value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="ffcb1886-6f91-48fc-80ec-189758a8ed86">
-    <name>ИмяВетки</name>
-    <synonym>
-      <key>ru</key>
-      <value>Имя ветки</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>100</length>
-      </stringQualifiers>
-    </type>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillChecking>ShowError</fillChecking>
-    <fillValue xsi:type="core:StringValue">
-      <value>master</value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="22f8d498-22c3-4588-811d-cba4811815ee">
-    <name>МинимальноеКоличествоМетаданных</name>
-    <synonym>
-      <key>ru</key>
-      <value>Минимальное количество метаданных</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>Number</types>
-      <numberQualifiers>
-        <precision>10</precision>
-      </numberQualifiers>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Минимальное количество метаданных при загрузке позволяет контролировать что 1С:Конфигуратор выгрузил все без ошибок и падений. Рекомендуется указывать количество в размере 90-95% от количества в в текущей версии.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:NumberValue">
-      <value>0</value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="68e68651-3ed3-4ded-b0b0-13a60b29d1bd">
-    <name>ОбрабатыватьВсеОчереди</name>
-    <synonym>
-      <key>ru</key>
-      <value>Обрабатывать все очереди</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>Boolean</types>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Флаг разрешения работы для всех очередей. Позволяет включать и отключать обработку очередей по текущей настройке конвертации.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:BooleanValue">
-      <value>true</value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="59fac5ee-ec7b-11e7-cf94-8c859066bfb6">
-    <name>ЗапретитьИспользованиеОбщихОчередей</name>
-    <synonym>
-      <key>ru</key>
-      <value>Запретить использование общих очередей</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>Boolean</types>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Будут использованы очереди только для текущего хранилища. Общие очереди выполняют обработку версий хранилища в порядке даты создания.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:BooleanValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="5e351ed8-ed70-4e03-a872-b888b77d36ef">
-    <name>КоличествоКоммитов</name>
-    <synonym>
-      <key>ru</key>
-      <value>Количество коммитов</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>Number</types>
-      <numberQualifiers>
-        <precision>10</precision>
-      </numberQualifiers>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Количество коммитов за сеанс фонового процесса, если указано 0 - нет ограничений.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="be0c9209-6d44-455c-a1a2-dae0e4d681a0">
-    <name>РазрешитьПомещатьАнонимноЕслиНеНайденПользователь</name>
-    <synonym>
-      <key>ru</key>
-      <value>Разрешить помещать анонимно если не найден пользователь</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>Boolean</types>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Если пользователь хранилища не найден в &quot;Информации пользователей&quot;, либо для него отсутствует email - для такого пользователя не будет разрешено выполнять коммит. Иначе, будет выполнен коммит от имени anonimous@localhost.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="76a1bac3-27f1-4b26-8d8d-971ea12e9db6">
-    <name>ИмяПроектаEDT</name>
-    <synonym>
-      <key>ru</key>
-      <value>Имя проекта EDT</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>String</types>
-      <stringQualifiers/>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Имя проекта EDT или относительный путь к каталогу проекта 1C:EDT в репозитории git,  где последний сегмент пути является именем проекта. Не может быть пустым.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillChecking>ShowError</fillChecking>
-    <fillValue xsi:type="core:StringValue">
-      <value></value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="125b0fab-30a6-4afd-84a5-856d3a3d375f">
-    <name>УдалятьКонфигурацииПоставщиков</name>
-    <synonym>
-      <key>ru</key>
-      <value>Удалять конфигурации поставщиков</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>Boolean</types>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Позволяет не хранить в репозитории файлы конфигураций поставщиков для оптимизации репозитория. 
-Не рекомендуется включать, если планируется загрузка конфигурации из файлов и обновление конфигураций поставщиков.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="f6fd915a-392f-4e7c-8add-97c25765dbd9">
-    <name>ВыгружатьИзменения</name>
-    <synonym>
-      <key>ru</key>
-      <value>Выгружать изменения</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>Boolean</types>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Начиная с платформы 8.3.10 возможно использовать выгрузку изменений между версиями - это позволяет существенно ускорить конвертацию. Для версий платформы ниже 8.3.15 необходимо использовать &quot;Очереди выполнения&quot; с данной опцией.</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillFromFillingValue>true</fillFromFillingValue>
-    <fillValue xsi:type="core:BooleanValue">
-      <value>true</value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="6ce778d3-9fad-43b1-afe9-a1e79e7ff535">
-    <name>Описание</name>
-    <synonym>
-      <key>ru</key>
-      <value>Описание</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>String</types>
-      <stringQualifiers/>
-    </type>
-    <mask></mask>
-    <multiLine>true</multiLine>
-    <extendedEdit>true</extendedEdit>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue">
-      <value></value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="02dee9a8-9e7c-4ecd-8dc5-46666fa8bb52">
-    <name>КонвертироватьВФорматEDT</name>
-    <synonym>
-      <key>ru</key>
-      <value>Конвертировать в формат EDT</value>
-    </synonym>
-    <type>
-      <types>Boolean</types>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Рекомендуется использовать конвертацию в формат 1C:EDT. Для переключения устаревших настроек воспользуйтесь обработкой &quot;Конвертация в формат EDT&quot;</value>
-    </toolTip>
-    <fillValue xsi:type="core:BooleanValue">
-      <value>true</value>
-    </fillValue>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -775,59 +313,106 @@
       <key>ru</key>
       <value>При изменении версии конфигурации, например с версии 1.0.0.1 -> 1.0.0.2, на последний коммит с версией 1.0.0.1 будет добавлен тег &quot;v1.0.0.1&quot;.</value>
     </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="3fe44b23-5143-459d-9549-06f56e2c70db">
-    <name>ВерсияEDT</name>
+  <attributes uuid="59fac5ee-ec7b-11e7-cf94-8c859066bfb6">
+    <name>ЗапретитьИспользованиеОбщихОчередей</name>
     <synonym>
       <key>ru</key>
-      <value>Версия EDT</value>
-    </synonym>
-    <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>10</length>
-      </stringQualifiers>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Компонента ring, в случае если на сервере конвертации хранилища установлено несколько версий EDT, требует явного указания версии. После указания версии во всех командах ring edt будет установлен номер версии.</value>
-    </toolTip>
-    <fillChecking>ShowError</fillChecking>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="0e1eaf6c-45d0-4b1c-bc03-734a8d8d59bd">
-    <name>ОтключитьЛогирование</name>
-    <synonym>
-      <key>ru</key>
-      <value>Отключить логирование</value>
+      <value>Запретить использование общих очередей</value>
     </synonym>
     <type>
       <types>Boolean</types>
     </type>
     <toolTip>
       <key>ru</key>
-      <value>Позволяет отключить логирование всех действий по проекту в файлы логов. Снижает нагрузку на диск, но усложняет расследование неполадок.</value>
+      <value>Будут использованы очереди только для текущего хранилища. Общие очереди выполняют обработку версий хранилища в порядке даты создания.</value>
     </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:BooleanValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="3cf31fb7-d51a-4b33-b104-dde96a56cd9e">
-    <name>ТипХранилища</name>
+  <attributes uuid="b2b6ca28-32ca-45e8-8e5a-9974c699724c">
+    <name>ИдентификаторЗадания</name>
     <synonym>
       <key>ru</key>
-      <value>Тип хранилища</value>
+      <value>Идентификатор задания</value>
     </synonym>
     <type>
-      <types>EnumRef.ТипыХранилищаКонфигураций</types>
+      <types>UUID</types>
     </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ffcb1886-6f91-48fc-80ec-189758a8ed86">
+    <name>ИмяВетки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя ветки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
-    <fillFromFillingValue>true</fillFromFillingValue>
-    <fillValue xsi:type="core:ReferenceValue">
-      <value>Enum.ТипыХранилищаКонфигураций.EnumValue.Конфигурация</value>
+    <fillValue xsi:type="core:StringValue">
+      <value>master</value>
     </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="66c00a58-0e73-4ebf-9fc6-a89a3d94ddd8">
+    <name>ИмяПользователяХранилища</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя пользователя хранилища</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="76a1bac3-27f1-4b26-8d8d-971ea12e9db6">
+    <name>ИмяПроектаEDT</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя проекта EDT</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>256</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Имя проекта EDT или относительный путь к каталогу проекта 1C:EDT в репозитории git,  где последний сегмент пути является именем проекта. Не может быть пустым.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:StringValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -847,48 +432,447 @@
       <key>ru</key>
       <value>Имя конфигурации расширения в хранилище 1С</value>
     </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:StringValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="53717675-a1d7-499f-91bd-89e9d50bf407">
-    <name>БазовыйПроект</name>
+  <attributes uuid="35633e19-742a-4b8e-aef4-44b459164f86">
+    <name>ИспользованиеЗадания</name>
     <synonym>
       <key>ru</key>
-      <value>Базовый проект</value>
+      <value>Использование задания</value>
     </synonym>
     <type>
-      <types>CatalogRef.ХранилищаКонфигураций</types>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2f6cc1a0-2612-47b8-8b47-9426ef0d5891">
+    <name>КаталогВыгрузкиВерсий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Каталог выгрузки версий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Каталог временных файлов. В нем будут создаваться временные каталоги под каждую версию. В windows желательно минимизировать путь, чтобы не превысить ограничение в 260 символов.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f2c4081b-ab44-4c1c-bb40-70dbf5a868be">
+    <name>КаталогДляАрхивацииОшибок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Каталог для архивации ошибок</value>
+    </synonym>
+    <type>
       <types>String</types>
       <stringQualifiers>
-        <length>255</length>
+        <length>256</length>
       </stringQualifiers>
     </type>
-    <fillChecking>ShowError</fillChecking>
-    <choiceParameters>
-      <name>Отбор.ТипХранилища</name>
-      <value xsi:type="core:ReferenceValue">
-        <value>Enum.ТипыХранилищаКонфигураций.EnumValue.Конфигурация</value>
-      </value>
-    </choiceParameters>
+    <toolTip>
+      <key>ru</key>
+      <value>Каталог, в который будут архивироваться каталоги версий, в которых возникли ошибки.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="998c0b86-d6e6-4cc6-a4e9-b2872deadb76">
-    <name>ВерсияПроектаEDT</name>
+  <attributes uuid="5e351ed8-ed70-4e03-a872-b888b77d36ef">
+    <name>КоличествоКоммитов</name>
     <synonym>
       <key>ru</key>
-      <value>Версия проекта EDT</value>
+      <value>Максимум коммитов в одном сеансе</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Количество коммитов за сеанс фонового процесса, если указано 0 - используется умолчание (10).</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6ce778d3-9fad-43b1-afe9-a1e79e7ff535">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
     </synonym>
     <type>
       <types>String</types>
-      <stringQualifiers>
-        <length>20</length>
-      </stringQualifiers>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <extendedEdit>true</extendedEdit>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7acadec3-b873-4fd1-9bac-18266e1f1811">
+    <name>ЛокальныйКаталогGit</name>
+    <synonym>
+      <key>ru</key>
+      <value>Локальный каталог git</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="dfb1f66e-af47-43b8-8640-8238b76a2cc4">
+    <name>МаксимальноеКоличествоПодготавливаемыхВерсий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Максимальное количество подготавливаемых версий</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Количество версий которое может быть подготовлено заранее перед коммитом. Если не указано, то без ограничений.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="22f8d498-22c3-4588-811d-cba4811815ee">
+    <name>МинимальноеКоличествоМетаданных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Минимальное количество метаданных</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Минимальное количество метаданных при загрузке позволяет контролировать что 1С:Конфигуратор выгрузил все без ошибок и падений. Рекомендуется указывать количество в размере 90-95% от количества в в текущей версии.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0e1eaf6c-45d0-4b1c-bc03-734a8d8d59bd">
+    <name>ОтключитьЛогирование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отключить логирование</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Позволяет отключить логирование всех действий по проекту в файлы логов. Снижает нагрузку на диск, но усложняет расследование неполадок.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4b0097a8-eafd-440f-b723-2eb3292fe160">
+    <name>ОтправлятьКоммитыВРепозиторийGit</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправлять коммиты в удаленный git-репозиторий</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a3ced7aa-315b-40f3-a44f-9a9538d2dbd7">
+    <name>ОчищатьНедостижимыеСсылки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Очищать недостижимые ссылки</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>При выгрузке в XML не выгружаются ссылки к недостижимым объектам, т. е. к таким объектам, которые были удалены в одной из предыдущих версий конфигурации (-ignoreUnresolvedReferences).</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a8780eea-09bc-48dd-9b57-96b98ce3ce90">
+    <name>ПарольПользователяХранилища</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пароль пользователя хранилища</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="06cfe4da-d495-426e-82fe-8e2611ac68f1">
+    <name>ПарольСервераGit</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пароль сервера git</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <passwordMode>true</passwordMode>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="62f22b4c-2b94-4a77-bcca-a5b95863bde9">
+    <name>ПерваяВерсия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Первая версия</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Первая версия в хранилище указывается, если хранилище было сокращено и есть копия хранилища. Если не указано - не учитывается.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="81e5a1a6-ed57-40f2-a6b5-4457e89ab051">
+    <name>ПользовательСервераGit</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь сервера git</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ee8c5ad9-5104-46d9-85a2-b590b26d8ed5">
+    <name>ПоследняяВерсия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Последняя версия</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Если заполнена, то отключается заполнение списка коммитов из истории хранилища.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="805c95dd-05ad-436d-ac56-db0830bcf89f">
+    <name>ПредставлениеРасписания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расписание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>256</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Представление расписания</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="be0c9209-6d44-455c-a1a2-dae0e4d681a0">
+    <name>РазрешитьПомещатьАнонимноЕслиНеНайденПользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешить помещать анонимно если не найден пользователь</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Если пользователь хранилища не найден в &quot;Информации пользователей&quot;, либо для него отсутствует email - для такого пользователя не будет разрешено выполнять коммит. Иначе, будет выполнен коммит от имени anonimous@localhost.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3cf31fb7-d51a-4b33-b104-dde96a56cd9e">
+    <name>ТипХранилища</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип хранилища</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипыХранилищаКонфигураций</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:ReferenceValue">
+      <value>Enum.ТипыХранилищаКонфигураций.EnumValue.Конфигурация</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="68e68651-3ed3-4ded-b0b0-13a60b29d1bd">
+    <name>УдалитьОбрабатыватьВсеОчереди</name>
+    <synonym>
+      <key>ru</key>
+      <value>(Не используется) Обрабатывать все очереди</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Флаг разрешения работы для всех очередей. Позволяет включать и отключать обработку очередей по текущей настройке конвертации.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:BooleanValue">
+      <value>true</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="18112d06-0831-4e6f-bb1e-5e707fe198f4">
+    <name>УдалятьВременныеДанныеВерсииПослеКоммита</name>
+    <synonym>
+      <key>ru</key>
+      <value>Удалять временные файлы версии после конвертации (рекомендуется)</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Автоматически очищать временный каталог версии после конвертации, когда он уже не нужен.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="125b0fab-30a6-4afd-84a5-856d3a3d375f">
+    <name>УдалятьКонфигурацииПоставщиков</name>
+    <synonym>
+      <key>ru</key>
+      <value>Удалять конфигурации поставщиков</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Позволяет не хранить в репозитории файлы конфигураций поставщиков для оптимизации репозитория. 
+Не рекомендуется включать, если планируется загрузка конфигурации из файлов и обновление конфигураций поставщиков.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
@@ -899,7 +883,6 @@
       <key>ru</key>
       <value>Форма элемента</value>
     </synonym>
-    <comment></comment>
     <includeHelpInContents>true</includeHelpInContents>
     <help>
       <pages>
@@ -915,7 +898,6 @@
       <key>ru</key>
       <value>Форма списка</value>
     </synonym>
-    <comment></comment>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>

@@ -12,57 +12,46 @@
     <key>ru</key>
     <value>Версии хранилища</value>
   </synonym>
-  <comment></comment>
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Catalog.ВерсииХранилища.StandardAttribute.Code</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>PredefinedDataName</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Predefined</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Ref</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>DeletionMark</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>IsFolder</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
@@ -73,34 +62,28 @@
       <key>ru</key>
       <value>Хранилище</value>
     </synonym>
-    <comment></comment>
     <fillFromFillingValue>true</fillFromFillingValue>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Parent</name>
-    <comment></comment>
     <fillFromFillingValue>true</fillFromFillingValue>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Description</name>
-    <comment></comment>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
@@ -111,12 +94,10 @@
       <key>ru</key>
       <value>Версия</value>
     </synonym>
-    <comment></comment>
     <fillValue xsi:type="core:NumberValue">
       <value>0</value>
     </fillValue>
     <fullTextSearch>Use</fullTextSearch>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
@@ -141,114 +122,127 @@
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
   <editType>InDialog</editType>
-  <choiceMode>BothWays</choiceMode>
   <defaultObjectForm>Catalog.ВерсииХранилища.Form.ФормаЭлемента</defaultObjectForm>
   <defaultListForm>Catalog.ВерсииХранилища.Form.ФормаСписка</defaultListForm>
-  <attributes uuid="f7f6eeac-9489-475f-bb38-97aade2249a4">
-    <name>ДатаСоздания</name>
+  <defaultChoiceForm>Catalog.ВерсииХранилища.Form.ФормаСписка</defaultChoiceForm>
+  <choiceHistoryOnInput>DontUse</choiceHistoryOnInput>
+  <attributes uuid="465e7a07-5e58-4aa1-8693-d3d7bc207b5e">
+    <name>Автор</name>
     <synonym>
       <key>ru</key>
-      <value>Дата создания</value>
+      <value>Автор</value>
     </synonym>
-    <comment></comment>
-    <type>
-      <types>Date</types>
-      <dateQualifiers/>
-    </type>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="cea4c7d2-6deb-4835-9c78-dfa04d2042f4">
-    <name>Пользователь</name>
-    <synonym>
-      <key>ru</key>
-      <value>Пользователь</value>
-    </synonym>
-    <comment></comment>
     <type>
       <types>String</types>
       <stringQualifiers>
         <length>100</length>
       </stringQualifiers>
     </type>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="21739b13-7a69-446b-8530-74f26cf567cf">
-    <name>Комментарий</name>
+  <attributes uuid="da425ebb-32c8-4f95-ae25-78158251ab2a">
+    <name>ВерсияКонфигурации</name>
     <synonym>
       <key>ru</key>
-      <value>Комментарий</value>
+      <value>Версия конфигурации</value>
     </synonym>
-    <comment></comment>
     <type>
       <types>String</types>
-      <stringQualifiers/>
+      <stringQualifiers>
+        <length>25</length>
+      </stringQualifiers>
     </type>
-    <mask></mask>
-    <multiLine>true</multiLine>
-    <extendedEdit>true</extendedEdit>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1165d625-968b-4314-9a16-ba7e8df52725">
+    <name>ВозниклаОшибка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Возникла ошибка</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="655bbacc-b888-4515-b93f-64df2b627efe">
-    <name>УдалитьКаталогФайловКонфигурации</name>
+  <attributes uuid="1c5a3283-9078-4779-8f9d-42d9f3592229">
+    <name>ВыгруженыТолькоИзменения</name>
     <synonym>
       <key>ru</key>
-      <value>Удалить каталог файлов конфигурации</value>
+      <value>Выгружены только изменения</value>
     </synonym>
-    <comment></comment>
     <type>
-      <types>String</types>
-      <stringQualifiers/>
+      <types>Boolean</types>
     </type>
-    <mask></mask>
+    <toolTip>
+      <key>ru</key>
+      <value>Из базы версии выгружены только изменения по сравнению с предыдущей версией.</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="e0557715-5cad-48d3-89fa-7c9dd0df5617">
-    <name>УдалитьКаталогИБ</name>
+  <attributes uuid="da028494-9fda-4b74-a5d6-292e3d1d9c95">
+    <name>ДатаНачалаОбработки</name>
     <synonym>
       <key>ru</key>
-      <value>Удалить каталог ИБ</value>
+      <value>Дата начала обработки</value>
     </synonym>
-    <comment></comment>
     <type>
-      <types>String</types>
-      <stringQualifiers/>
+      <types>Date</types>
+      <dateQualifiers/>
     </type>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="8dfb2f95-a241-4f70-b997-dc57b2ab7c5a">
-    <name>Состояние</name>
+  <attributes uuid="f7f6eeac-9489-475f-bb38-97aade2249a4">
+    <name>ДатаСоздания</name>
     <synonym>
       <key>ru</key>
-      <value>Состояние</value>
+      <value>Дата создания</value>
     </synonym>
-    <comment></comment>
     <type>
-      <types>EnumRef.СостоянияВерсии</types>
+      <types>Date</types>
+      <dateQualifiers/>
     </type>
-    <mask></mask>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0cb96095-f44a-442a-90d5-14bea97f525c">
+    <name>Источник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Источник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ХранилищаКонфигураций</types>
+      <types>CatalogRef.ОчередиВыполнения</types>
+      <types>CatalogRef.КопииХранилищКонфигурации</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Источник выгрузки версии хранилища</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
@@ -261,40 +255,15 @@
       <key>ru</key>
       <value>Каталог временных файлов</value>
     </synonym>
-    <comment></comment>
     <type>
       <types>String</types>
-      <stringQualifiers/>
+      <stringQualifiers>
+        <length>512</length>
+      </stringQualifiers>
     </type>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue">
-      <value></value>
-    </fillValue>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="0cb96095-f44a-442a-90d5-14bea97f525c">
-    <name>Источник</name>
-    <synonym>
-      <key>ru</key>
-      <value>Источник</value>
-    </synonym>
-    <comment></comment>
-    <type>
-      <types>CatalogRef.ХранилищаКонфигураций</types>
-      <types>CatalogRef.ОчередиВыполнения</types>
-      <types>CatalogRef.КопииХранилищКонфигурации</types>
-    </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Источник выгрузки версии хранилища</value>
-    </toolTip>
-    <mask></mask>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -304,14 +273,12 @@
       <key>ru</key>
       <value>Количество метаданных</value>
     </synonym>
-    <comment></comment>
     <type>
       <types>Number</types>
       <numberQualifiers>
         <precision>10</precision>
       </numberQualifiers>
     </type>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:NumberValue">
@@ -320,21 +287,100 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="1c5a3283-9078-4779-8f9d-42d9f3592229">
-    <name>ВыгрузкаИзменений</name>
+  <attributes uuid="79f02a80-5f91-4fd9-8aa4-26998d0baef4">
+    <name>КоличествоОшибок</name>
     <synonym>
       <key>ru</key>
-      <value>Выгрузка изменений</value>
+      <value>Количество ошибок</value>
     </synonym>
-    <comment></comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="21739b13-7a69-446b-8530-74f26cf567cf">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <extendedEdit>true</extendedEdit>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cea4c7d2-6deb-4835-9c78-dfa04d2042f4">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8dfb2f95-a241-4f70-b997-dc57b2ab7c5a">
+    <name>Состояние</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состояние</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СостоянияВерсии</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cc95cf24-66a0-4b28-8de9-068ad9e2f1c1">
+    <name>ТекстОшибки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст ошибки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1e15e038-3814-4631-bb31-2029ed473430">
+    <name>ТребуетсяПолнаяВыгрузка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требуется полная выгрузка</value>
+    </synonym>
     <type>
       <types>Boolean</types>
     </type>
-    <toolTip>
-      <key>ru</key>
-      <value>Из базы версии выгружены только изменения по сравнению с предыдущей версией. Доступно начиная с платформы 8.3.10.</value>
-    </toolTip>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
@@ -347,7 +393,6 @@
       <key>ru</key>
       <value>Хеш</value>
     </synonym>
-    <comment></comment>
     <type>
       <types>String</types>
       <stringQualifiers>
@@ -358,12 +403,9 @@
       <key>ru</key>
       <value>Хеш SHA1 коммита версии в Git, заполняется автоматически при помещении версии в репозиторий.</value>
     </toolTip>
-    <mask></mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:StringValue">
-      <value></value>
-    </fillValue>
+    <fillValue xsi:type="core:StringValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -377,14 +419,11 @@
       <key>ru</key>
       <value>Состав</value>
     </synonym>
-    <comment></comment>
     <standardAttributes>
       <dataHistory>Use</dataHistory>
       <name>LineNumber</name>
-      <comment></comment>
       <fillValue xsi:type="core:UndefinedValue"/>
       <fullTextSearch>Use</fullTextSearch>
-      <mask></mask>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
     </standardAttributes>
@@ -394,14 +433,12 @@
         <key>ru</key>
         <value>Тип</value>
       </synonym>
-      <comment></comment>
       <type>
         <types>String</types>
         <stringQualifiers>
           <length>10</length>
         </stringQualifiers>
       </type>
-      <mask></mask>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -412,14 +449,12 @@
         <key>ru</key>
         <value>Объект метаданных</value>
       </synonym>
-      <comment></comment>
       <type>
         <types>String</types>
         <stringQualifiers>
           <length>200</length>
         </stringQualifiers>
       </type>
-      <mask></mask>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -431,7 +466,6 @@
       <key>ru</key>
       <value>Форма элемента</value>
     </synonym>
-    <comment></comment>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
@@ -441,8 +475,101 @@
       <key>ru</key>
       <value>Форма списка</value>
     </synonym>
-    <comment></comment>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
+  <commands uuid="66b89a03-0bac-42ea-ba58-68655ef4f9a6">
+    <name>УстановитьСостояниеПолученCF</name>
+    <synonym>
+      <key>ru</key>
+      <value>Установить состояние &quot;Получен CF&quot;</value>
+    </synonym>
+    <group>CommandGroup.УстановитьСостояние</group>
+    <commandParameterType>
+      <types>CatalogRef.ВерсииХранилища</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <modifiesData>true</modifiesData>
+    <representation>Auto</representation>
+    <onMainServerUnavalableBehavior>MakeDisable</onMainServerUnavalableBehavior>
+  </commands>
+  <commands uuid="b66a83b5-39ff-4bfc-a593-18e0b879d868">
+    <name>УстановитьСостояниеВыгруженаВXML</name>
+    <synonym>
+      <key>ru</key>
+      <value>Установить состояние &quot;Выгружена в XML&quot;</value>
+    </synonym>
+    <group>CommandGroup.УстановитьСостояние</group>
+    <commandParameterType>
+      <types>CatalogRef.ВерсииХранилища</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <modifiesData>true</modifiesData>
+    <representation>Auto</representation>
+    <onMainServerUnavalableBehavior>MakeDisable</onMainServerUnavalableBehavior>
+  </commands>
+  <commands uuid="677a60b6-2cee-4e5a-9c44-843cb51032ad">
+    <name>УстановитьСостояниеЗагруженаВEDT</name>
+    <synonym>
+      <key>ru</key>
+      <value>Установить состояние &quot;Загружена в EDT&quot;</value>
+    </synonym>
+    <group>CommandGroup.УстановитьСостояние</group>
+    <commandParameterType>
+      <types>CatalogRef.ВерсииХранилища</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <modifiesData>true</modifiesData>
+    <representation>Auto</representation>
+    <onMainServerUnavalableBehavior>MakeDisable</onMainServerUnavalableBehavior>
+  </commands>
+  <commands uuid="96f9bb32-eae6-4fee-bbb6-0d730eb45d5c">
+    <name>УстановитьСостояниеПомещенаВGit</name>
+    <synonym>
+      <key>ru</key>
+      <value>Установить состояние &quot;Помещена в Git&quot;</value>
+    </synonym>
+    <group>CommandGroup.УстановитьСостояние</group>
+    <commandParameterType>
+      <types>CatalogRef.ВерсииХранилища</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <modifiesData>true</modifiesData>
+    <representation>Auto</representation>
+    <toolTip>
+      <key>ru</key>
+      <value>Установить состояние &quot;Помещена в Git&quot;</value>
+    </toolTip>
+    <onMainServerUnavalableBehavior>MakeDisable</onMainServerUnavalableBehavior>
+  </commands>
+  <commands uuid="2eda9a33-eef1-4472-9b5b-5bc2a97ee351">
+    <name>СброситьСостояниеИОтключитьПолнуюВыгрузку</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сбросить состояние и отключить полную выгрузку</value>
+    </synonym>
+    <group>CommandGroup.УстановитьСостояние</group>
+    <commandParameterType>
+      <types>CatalogRef.ВерсииХранилища</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <modifiesData>true</modifiesData>
+    <representation>Auto</representation>
+    <onMainServerUnavalableBehavior>MakeDisable</onMainServerUnavalableBehavior>
+  </commands>
+  <commands uuid="29ab8730-4add-4a0f-9084-c8a0af263815">
+    <name>СброситьСостояниеИВключитьПолнуюВыгрузку</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сбросить состояние и включить полную выгрузку</value>
+    </synonym>
+    <group>CommandGroup.УстановитьСостояние</group>
+    <commandParameterType>
+      <types>CatalogRef.ВерсииХранилища</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <modifiesData>true</modifiesData>
+    <representation>Auto</representation>
+    <onMainServerUnavalableBehavior>MakeDisable</onMainServerUnavalableBehavior>
+  </commands>
 </mdclass:Catalog>

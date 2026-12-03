@@ -3,17 +3,16 @@
   <name>ГитКонвертер</name>
   <synonym>
     <key>ru</key>
-    <value>1С:ГитКонвертер, ред. 1.0</value>
+    <value>1С:ГитКонвертер, ред. 2.0</value>
   </synonym>
-  <comment></comment>
   <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="74bc66aa-4827-4253-be13-e7622b3b00a5"/>
   <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="b0b02722-0943-4ae8-adc1-a3dc730a6ca6"/>
   <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="d078fb2b-c995-4676-832c-a910a4b94d04"/>
   <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="2bfd99fd-fa81-4365-a762-42b9be7ada36"/>
   <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="f7f09b5c-9e29-4f8c-9d24-a2523dcf02a5"/>
   <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="eb8fc40a-8eb0-4025-9521-b43d004eeb18"/>
-  <namePrefix></namePrefix>
-  <configurationExtensionCompatibilityMode>8.3.12</configurationExtensionCompatibilityMode>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="41517148-9c16-4ae3-877c-ebb3d095abc7"/>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
@@ -21,7 +20,7 @@
   <defaultRoles>Role.АдминистраторСистемы</defaultRoles>
   <defaultRoles>Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок</defaultRoles>
   <vendor>Фирма &quot;1С&quot;</vendor>
-  <version>1.1.1.1</version>
+  <version>2.0.1.11</version>
   <updateCatalogAddress>http://downloads.v8.1c.ru/tmplts/</updateCatalogAddress>
   <includeHelpInContents>true</includeHelpInContents>
   <help>
@@ -29,6 +28,15 @@
       <lang>ru</lang>
     </pages>
   </help>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
   <defaultLanguage>Language.Русский</defaultLanguage>
   <briefInformation>
     <key>ru</key>
@@ -54,55 +62,98 @@
   <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
   <modalityUseMode>DontUse</modalityUseMode>
   <synchronousExtensionAndAddInCallUseMode>DontUse</synchronousExtensionAndAddInCallUseMode>
-  <compatibilityMode>8.3.12</compatibilityMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
   <languages uuid="ed426b54-96a4-48ad-95c4-9e10c774ca73">
     <name>Русский</name>
     <synonym>
       <key>ru</key>
       <value>Русский</value>
     </synonym>
-    <comment></comment>
     <languageCode>ru</languageCode>
   </languages>
+  <styleItems>StyleItem.ЗаголовокПоляЗаполняемогоАвтоматическиЦвет</styleItems>
+  <styleItems>StyleItem.ОбычнаяГруппаЦвет</styleItems>
+  <styleItems>StyleItem.ОбычнаяГруппаШрифт</styleItems>
+  <styleItems>StyleItem.ПоясняющийОшибкуТекст</styleItems>
+  <styleItems>StyleItem.ПоясняющийТекст</styleItems>
   <styleItems>StyleItem.ТекстЗапрещеннойЯчейкиЦвет</styleItems>
+  <styleItems>StyleItem.ФонУправляющегоПоля</styleItems>
+  <styleItems>StyleItem.ЦветФонаПредупреждения</styleItems>
+  <styleItems>StyleItem.ЦветФонаСлабогоПредупреждения</styleItems>
+  <styleItems>StyleItem.ЦветФонаУспех</styleItems>
   <commonPictures>CommonPicture.ВыполнитьРегламентноеЗаданиеВручную</commonPictures>
   <commonPictures>CommonPicture.ДлительнаяОперация48</commonPictures>
+  <commonPictures>CommonPicture.ЗаполнитьФорму</commonPictures>
+  <commonPictures>CommonPicture.ЗеленыйЛист</commonPictures>
+  <commonPictures>CommonPicture.Информация32</commonPictures>
+  <commonPictures>CommonPicture.КартинкаЗапуститьВсе</commonPictures>
+  <commonPictures>CommonPicture.КартинкаОстановитьВсе</commonPictures>
+  <commonPictures>CommonPicture.ПиктограммыЭлементов</commonPictures>
+  <commonPictures>CommonPicture.СтрелкаВверх</commonPictures>
+  <commonPictures>CommonPicture.СтрелкаВлево</commonPictures>
+  <commonPictures>CommonPicture.СтрелкаВниз</commonPictures>
+  <commonPictures>CommonPicture.СтрелкаВнизЗеленая</commonPictures>
+  <commonPictures>CommonPicture.СтрелкаВнизКрасная</commonPictures>
+  <commonPictures>CommonPicture.СтрелкаВнизСерая</commonPictures>
+  <commonPictures>CommonPicture.СтрелкаВправоЗеленая</commonPictures>
+  <commonPictures>CommonPicture.СтрелкаВправоКрасная</commonPictures>
+  <commonPictures>CommonPicture.СтрелкаВправоСерая</commonPictures>
+  <commonPictures>CommonPicture.Успешно</commonPictures>
+  <commonPictures>CommonPicture.Успешно32</commonPictures>
+  <commonPictures>CommonPicture.Ошибка</commonPictures>
+  <sessionParameters>SessionParameter.ПараметрыКлиентаНаСервере</sessionParameters>
   <roles>Role.ПолныеПрава</roles>
   <roles>Role.АдминистраторСистемы</roles>
   <roles>Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок</roles>
   <commonModules>CommonModule.ДлительныеОперации</commonModules>
   <commonModules>CommonModule.ДлительныеОперацииКлиент</commonModules>
   <commonModules>CommonModule.КонвертацияХранилища</commonModules>
-  <commonModules>CommonModule.ОбработкаОчередей</commonModules>
+  <commonModules>CommonModule.КонвертацияХранилищаПереопределяемый</commonModules>
+  <commonModules>CommonModule.КонвертацияХранилищаПовтИсп</commonModules>
   <commonModules>CommonModule.ОбщегоНазначения</commonModules>
+  <commonModules>CommonModule.ОбщегоНазначенияВызовСервера</commonModules>
   <commonModules>CommonModule.ОбщегоНазначенияГлобальный</commonModules>
   <commonModules>CommonModule.ОбщегоНазначенияКлиент</commonModules>
   <commonModules>CommonModule.ОбщегоНазначенияКлиентСервер</commonModules>
   <commonModules>CommonModule.ОбщегоНазначенияПовтИсп</commonModules>
+  <commonModules>CommonModule.ПроцессыСервера</commonModules>
   <commonModules>CommonModule.РаботаВБезопасномРежиме</commonModules>
   <commonModules>CommonModule.РегламентныеЗаданияСервер</commonModules>
   <commonModules>CommonModule.РегламентныеЗаданияСлужебный</commonModules>
   <commonModules>CommonModule.СтандартныеПодсистемыСервер</commonModules>
+  <commonModules>CommonModule.СтроковыеФункции</commonModules>
   <commonModules>CommonModule.СтроковыеФункцииКлиентСервер</commonModules>
   <scheduledJobs>ScheduledJob.ВыгрузкаВерсииИзКопииХранилища</scheduledJobs>
   <scheduledJobs>ScheduledJob.КонвертацияХранилища</scheduledJobs>
   <scheduledJobs>ScheduledJob.ОбработкаОчереди</scheduledJobs>
+  <scheduledJobs>ScheduledJob.ОчисткаОтМусора</scheduledJobs>
+  <functionalOptions>FunctionalOption.ДобавлятьВременныеБазыВСписок</functionalOptions>
   <functionalOptions>FunctionalOption.ИспользоватьНесколькоВерсийEDT</functionalOptions>
-  <functionalOptions>FunctionalOption.ИспользоватьОчередиВыполнения</functionalOptions>
+  <commandGroups>CommandGroup.УстановитьСостояние</commandGroups>
+  <constants>Constant.АрхивироватьОшибки</constants>
+  <constants>Constant.ВерсияДанныхИБ</constants>
+  <constants>Constant.ВерсияПлатформы</constants>
+  <constants>Constant.ДобавлятьВременныеБазыВСписок</constants>
   <constants>Constant.ИспользоватьНесколькоВерсийEDT</constants>
-  <constants>Constant.ИспользоватьОчередиВыполнения</constants>
-  <constants>Constant.ПутьКВерсиямПлатформыНаСервере</constants>
-  <commonForms>CommonForm.Настройки</commonForms>
+  <constants>Constant.КаталогEDT</constants>
+  <constants>Constant.КонвертацияОстановлена</constants>
+  <constants>Constant.МаксимальноеКоличествоОшибокВерсии</constants>
+  <constants>Constant.МаксимальноеКоличествоЧастичныхВыгрузокПодряд</constants>
+  <constants>Constant.МинутДоПринудительнойОстановки</constants>
+  <constants>Constant.МинутДоПроверкиЗависания</constants>
+  <constants>Constant.ШаблонКаталогаПлатформы</constants>
   <catalogs>Catalog.ВерсииХранилища</catalogs>
   <catalogs>Catalog.КопииХранилищКонфигурации</catalogs>
   <catalogs>Catalog.ОчередиВыполнения</catalogs>
   <catalogs>Catalog.ХранилищаКонфигураций</catalogs>
+  <catalogs>Catalog.ВерсииEDT</catalogs>
   <enums>Enum.ОперацииОчереди</enums>
   <enums>Enum.СостоянияВерсии</enums>
   <enums>Enum.ТипыХранилищаКонфигураций</enums>
   <reports>Report.СкоростьКонвертации</reports>
   <dataProcessors>DataProcessor.РегламентныеИФоновыеЗадания</dataProcessors>
-  <dataProcessors>DataProcessor.КонвертацияВФорматEDT</dataProcessors>
+  <dataProcessors>DataProcessor.Настройки</dataProcessors>
   <informationRegisters>InformationRegister.ИнформацияПользователей</informationRegisters>
-  <informationRegisters>InformationRegister.СостоянияВерсии</informationRegisters>
+  <informationRegisters>InformationRegister.СостоянияВерсий</informationRegisters>
+  <informationRegisters>InformationRegister.СостоянияХранилищ</informationRegisters>
 </mdclass:Configuration>

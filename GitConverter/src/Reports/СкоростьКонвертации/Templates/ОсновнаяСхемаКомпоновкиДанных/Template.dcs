@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<dataSource>
 		<name>ИсточникДанных1</name>
@@ -131,19 +131,23 @@
 			</role>
 		</field>
 		<field xsi:type="DataSetFieldField">
-			<dataPath>ВыгрузкаИзменений</dataPath>
-			<field>ВыгрузкаИзменений</field>
+			<dataPath>ВерсияХранилища</dataPath>
+			<field>ВерсияХранилища</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВыгруженыТолькоИзменения</dataPath>
+			<field>ВыгруженыТолькоИзменения</field>
 		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ
 	ВерсииХранилища.Ссылка КАК Версия,
 	ВерсииХранилища.Владелец КАК Хранилище,
-	СостоянияВерсииСрезПоследних.Период,
-	ВерсииХранилища.Код,
-	ВерсииХранилища.Пользователь,
-	ВерсииХранилища.Состояние,
-	ВерсииХранилища.КоличествоМетаданных,
-	ВерсииХранилища.ВыгрузкаИзменений,
+	СостоянияВерсииСрезПоследних.Период КАК Период,
+	ВерсииХранилища.Код КАК Код,
+	ВерсииХранилища.Пользователь КАК Пользователь,
+	ВерсииХранилища.Состояние КАК Состояние,
+	ВерсииХранилища.КоличествоМетаданных КАК КоличествоМетаданных,
+	ВерсииХранилища.ВыгруженыТолькоИзменения КАК ВыгруженыТолькоИзменения,
 	1 КАК КоличествоВерсий,
 	НАЧАЛОПЕРИОДА(СостоянияВерсииСрезПоследних.Период, МЕСЯЦ) КАК ПериодМасяц,
 	НАЧАЛОПЕРИОДА(СостоянияВерсииСрезПоследних.Период, НЕДЕЛЯ) КАК ПериодНеделя,
@@ -152,7 +156,7 @@
 	НАЧАЛОПЕРИОДА(СостоянияВерсииСрезПоследних.Период, МИНУТА) КАК ПериодМинута
 ИЗ
 	Справочник.ВерсииХранилища КАК ВерсииХранилища
-		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СостоянияВерсии.СрезПоследних КАК СостоянияВерсииСрезПоследних
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СостоянияВерсий.СрезПоследних КАК СостоянияВерсииСрезПоследних
 		ПО ВерсииХранилища.Ссылка = СостоянияВерсииСрезПоследних.ВерсияХранилища</query>
 	</dataSet>
 	<totalField>
@@ -200,7 +204,7 @@
 				<dcsset:item xsi:type="dcsset:FilterItemComparison">
 					<dcsset:left xsi:type="dcscor:Field">Состояние</dcsset:left>
 					<dcsset:comparisonType>Equal</dcsset:comparisonType>
-					<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.СостоянияВерсии.ВерсияПомещена</dcsset:right>
+					<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.СостоянияВерсии.ПомещенаВGit</dcsset:right>
 				</dcsset:item>
 				<dcsset:viewMode>Normal</dcsset:viewMode>
 				<dcsset:userSettingID>dcbab703-3ed1-440a-a994-6b5087291d70</dcsset:userSettingID>
